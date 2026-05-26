@@ -1,0 +1,10 @@
+[asset]
+name = "sample_sprite"
+kind = "sprite"
+image = "sample_sprite.png"
+width = 128
+height = 128
+frames = 1
+pivot = "center"
+source = "tessera-compatible"
+
