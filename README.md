@@ -56,7 +56,9 @@ vibekit preview asset.toml --out preview.png
 That keeps Tessera focused on generating and critiquing visuals, while VibeKit
 focuses on loading, rendering, and eventually running games.
 
+See [docs/architecture.md](docs/architecture.md) for the broader Vibe
+Engineering architecture.
+
 ## License
 
 MIT
-
