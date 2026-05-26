@@ -4,6 +4,9 @@ VibeKit is the runtime layer of a broader Vibe Engineering workflow. The goal is
 not to build another traditional editor. The goal is to make game creation
 commandable, inspectable, repeatable, and friendly to AI agents.
 
+The operating doctrine is captured in
+[Inspectable Production Loop](inspectable-production-loop.md).
+
 ## System Map
 
 ```mermaid
